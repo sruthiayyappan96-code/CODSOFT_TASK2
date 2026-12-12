@@ -35,13 +35,6 @@ Fraud is extremely rare, so accuracy alone is misleading (a model that always sa
 ## 🛠️ Tools & Libraries
 Python · pandas · NumPy · scikit-learn · matplotlib · seaborn · Jupyter Notebook
 
-## 📁 Files
-```
-CODSOFT_TASK2/
-├── Credit Card Fraud Detection.ipynb
-└── README.md
-```
-
 ## ▶️ How to Run
 ```bash
 pip install pandas numpy scikit-learn matplotlib seaborn jupyter
